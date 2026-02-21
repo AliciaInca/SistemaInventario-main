@@ -1,0 +1,5 @@
+1,Lapiz Labial Maybelline SuperStay Matte Ink,15,12.99
+2,Base Liquida Loreal Infallible 24H,10,18.50
+3,Polvo Compacto MAC Studio Fix,8,35.00
+4,Rimel Maybelline Lash Sensational,20,11.75
+5,Delineador Liquido NYX Epic Ink,12,10.50
